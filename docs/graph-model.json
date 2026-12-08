@@ -1,0 +1,106 @@
+{
+  "style": {
+    "font-family": "sans-serif",
+    "background-color": "#0f172a",
+    "node-color": "#ffffff",
+    "border-width": 4,
+    "border-color": "#000000",
+    "radius": 50,
+    "node-padding": 5,
+    "arrow-width": 3,
+    "arrow-color": "#94a3b8",
+    "label-color": "#ffffff",
+    "label-background-color": "#1e293b"
+  },
+  "nodes": [
+    {
+      "id": "n0",
+      "position": { "x": 150, "y": 250 },
+      "caption": "User",
+      "labels": ["User"],
+      "properties": {
+        "userId": "String (UNIQUE)",
+        "name": "String",
+        "country": "String",
+        "plan": "Free | Premium",
+        "joinedAt": "Date"
+      },
+      "style": { "node-color": "#0284c7", "border-color": "#38bdf8" }
+    },
+    {
+      "id": "n1",
+      "position": { "x": 450, "y": 100 },
+      "caption": "Playlist",
+      "labels": ["Playlist"],
+      "properties": {
+        "playlistId": "String (UNIQUE)",
+        "name": "String",
+        "mood": "String"
+      },
+      "style": { "node-color": "#be185d", "border-color": "#ec4899" }
+    },
+    {
+      "id": "n2",
+      "position": { "x": 500, "y": 280 },
+      "caption": "Track",
+      "labels": ["Track"],
+      "properties": {
+        "trackId": "String (UNIQUE)",
+        "title": "String",
+        "durationSec": "Integer",
+        "bpm": "Integer",
+        "energy": "Float",
+        "releaseYear": "Integer"
+      },
+      "style": { "node-color": "#15803d", "border-color": "#22c55e" }
+    },
+    {
+      "id": "n3",
+      "position": { "x": 420, "y": 480 },
+      "caption": "Artist",
+      "labels": ["Artist"],
+      "properties": {
+        "artistId": "String (UNIQUE)",
+        "name": "String",
+        "country": "String",
+        "monthlyListeners": "Integer"
+      },
+      "style": { "node-color": "#c2410c", "border-color": "#f97316" }
+    },
+    {
+      "id": "n4",
+      "position": { "x": 800, "y": 180 },
+      "caption": "Genre",
+      "labels": ["Genre"],
+      "properties": {
+        "genreId": "String (UNIQUE)",
+        "name": "String"
+      },
+      "style": { "node-color": "#a16207", "border-color": "#eab308" }
+    },
+    {
+      "id": "n5",
+      "position": { "x": 800, "y": 480 },
+      "caption": "Album",
+      "labels": ["Album"],
+      "properties": {
+        "albumId": "String (UNIQUE)",
+        "title": "String",
+        "releaseYear": "Integer"
+      },
+      "style": { "node-color": "#7e22ce", "border-color": "#a855f7" }
+    }
+  ],
+  "relationships": [
+    { "id": "r0", "fromId": "n0", "toId": "n0", "type": "FOLLOWS_USER", "properties": { "since": "Date" } },
+    { "id": "r1", "fromId": "n0", "toId": "n1", "type": "CREATED", "properties": {} },
+    { "id": "r2", "fromId": "n1", "toId": "n2", "type": "CONTAINS", "properties": { "position": "Integer" } },
+    { "id": "r3", "fromId": "n0", "toId": "n2", "type": "LISTENED", "properties": { "playCount": "Integer", "rating": "Integer", "lastPlayedAt": "Date" } },
+    { "id": "r4", "fromId": "n0", "toId": "n2", "type": "LIKED", "properties": { "rating": "Integer" } },
+    { "id": "r5", "fromId": "n0", "toId": "n3", "type": "FOLLOWS_ARTIST", "properties": { "since": "Date" } },
+    { "id": "r6", "fromId": "n3", "toId": "n2", "type": "PERFORMED", "properties": {} },
+    { "id": "r7", "fromId": "n3", "toId": "n5", "type": "RELEASED", "properties": {} },
+    { "id": "r8", "fromId": "n2", "toId": "n5", "type": "IN_ALBUM", "properties": {} },
+    { "id": "r9", "fromId": "n2", "toId": "n4", "type": "IN_GENRE", "properties": {} }
+  ]
+}

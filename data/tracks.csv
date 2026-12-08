@@ -1,0 +1,31 @@
+trackId,title,durationSec,bpm,energy,releaseYear,albumId,artistId,genres
+t01,Do I Wanna Glow,272,85,0.68,2021,al01,a01,g01;g03
+t02,R U Electric,201,146,0.89,2021,al01,a01,g01
+t03,Midnight Velvet,238,118,0.74,2023,al02,a01,g01;g03
+t04,Less I Know Better,216,117,0.76,2020,al03,a02,g03;g05
+t05,Let It Drift,466,125,0.82,2020,al03,a02,g03;g01
+t06,Borderline Echo,237,98,0.69,2020,al03,a02,g03;g02
+t07,Instant Crush Beat,337,110,0.71,2019,al04,a03,g05;g02
+t08,Get Lucky Groove,248,116,0.84,2019,al04,a03,g05;g02
+t09,Digital Love Wave,301,124,0.88,2019,al04,a03,g05
+t10,Brisa de Ipanema,215,92,0.45,2022,al05,a04,g04;g07
+t11,Samba da Garoa,198,104,0.58,2022,al05,a04,g04
+t12,Violao e Mar,240,86,0.38,2024,al14,a04,g04;g07
+t13,Tempo Perdido Redux,302,132,0.81,2018,al06,a05,g01;g04
+t14,Pais e Filhos Acustico,308,112,0.62,2018,al06,a05,g01;g04
+t15,Ventos do Sul,265,128,0.77,2018,al06,a05,g01
+t16,Nightcall Protocol,258,91,0.65,2023,al07,a06,g05
+t17,Turbo Grid,219,138,0.93,2023,al07,a06,g05
+t18,AmarElo Vivo,314,94,0.72,2021,al08,a07,g06;g04
+t19,Levanta e Anda,185,98,0.85,2021,al08,a07,g06
+t20,Principia Flow,342,88,0.54,2021,al08,a07,g06;g04
+t21,Autumn in Manhattan,295,78,0.34,2020,al09,a08,g07
+t22,Saxophone Rain,264,82,0.41,2020,al09,a08,g07;g08
+t23,Coffee & Commits,168,76,0.28,2024,al10,a09,g08
+t24,Lo-Fi Deployment,182,80,0.31,2024,al10,a09,g08;g07
+t25,Midnight Debug,154,74,0.25,2024,al10,a09,g08
+t26,Luz da Cidade,196,120,0.79,2023,al11,a10,g02;g04
+t27,Ritmo de Verao,205,126,0.86,2023,al11,a10,g02;g05
+t28,Reptilia Lights,221,158,0.92,2022,al12,a11,g01;g03
+t29,Last Nite Garage,193,104,0.84,2022,al12,a11,g01;g03
+t30,Groove Tropical,224,114,0.80,2023,al13,a12,g04;g02

@@ -1,0 +1,4 @@
+# Salve aqui os prints gerados no Neo4j AuraDB (Query / Explore):
+# - schema-visualization.png (resultado de CALL db.schema.visualization())
+# - hybrid-recommendation.png (resultado da Query Q3)
+# - subgraph-ana.png (resultado da Query Q8 em Graph View)
